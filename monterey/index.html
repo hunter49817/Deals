@@ -6,7 +6,7 @@
 <title>417 E Monterey Ave | North Blue</title>
 <meta name="description" content="2 bed / 1.5 bath in Stockton, CA. First come, first serve at $227,000.">
 <meta property="og:title" content="417 E Monterey Ave, Stockton, CA 95204">
-<meta property="og:description" content="First come, first serve at $227,000. 2 / 1.5, 1,302 sq ft. North Blue Investments.">
+<meta property="og:description" content="First come, first serve at $227,000. 2 / 1.5, 1,032 sq ft. North Blue Investments.">
 <meta property="og:image" content="https://lh3.googleusercontent.com/d/1bkM6kzW-J3i7Ic0qGmF1DHEdbUD1LDAM=w1200">
 <meta name="robots" content="noindex">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -266,6 +266,17 @@ body{background:radial-gradient(900px 420px at 50% -120px,rgba(79,139,255,.14),t
 .thumbs{grid-template-columns:repeat(2,1fr)}
 .thumbs img{aspect-ratio:16/9 !important}
 .cover img{object-position:center 62%}
+/* computers: price sits to the right of the address, so the numbers move up */
+@media (min-width:860px){
+  .hero{display:grid;grid-template-columns:1fr auto;column-gap:28px;row-gap:6px}
+  .hero h1{grid-column:1;grid-row:1;align-self:end}
+  .hero .city{grid-column:1;grid-row:2;align-self:start}
+  .hero .price-note{grid-column:2;grid-row:1;align-self:end;text-align:right;margin-top:0}
+  .hero .price-row{display:contents}
+  .hero .price{grid-column:2;grid-row:2;justify-self:end;text-align:right}
+  .hero .links{grid-column:1;grid-row:3;margin-top:8px}
+  .hero .hint{grid-column:2;grid-row:3;align-self:center;justify-self:end}
+}
 </style>
 </head>
 <body>
@@ -291,7 +302,7 @@ body{background:radial-gradient(900px 420px at 50% -120px,rgba(79,139,255,.14),t
   <div class="stats">
     <div class="stat"><b>$370k</b><small>Estimated ARV</small></div>
     <div class="stat"><b>2 / 1.5</b><small>Beds / Baths</small></div>
-    <div class="stat"><b>1,302</b><small>Sq ft living area</small></div>
+    <div class="stat"><b>1,032</b><small>Sq ft living area</small></div>
     <div class="stat"><b>3,999</b><small>Sq ft lot size</small></div>
   </div>
 

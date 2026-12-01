@@ -260,6 +260,17 @@ body{background:radial-gradient(900px 420px at 50% -120px,rgba(79,139,255,.14),t
 .price,.bar b{background:linear-gradient(180deg,#5C94FF,#3D7BF5);-webkit-background-clip:text;background-clip:text}
 .city{color:#3D7BF5}
 .hint{opacity:.7}
+/* computers: price sits to the right of the address, so the numbers move up */
+@media (min-width:860px){
+  .hero{display:grid;grid-template-columns:1fr auto;column-gap:28px;row-gap:6px}
+  .hero h1{grid-column:1;grid-row:1;align-self:end}
+  .hero .city{grid-column:1;grid-row:2;align-self:start}
+  .hero .price-note{grid-column:2;grid-row:1;align-self:end;text-align:right;margin-top:0}
+  .hero .price-row{display:contents}
+  .hero .price{grid-column:2;grid-row:2;justify-self:end;text-align:right}
+  .hero .links{grid-column:1;grid-row:3;margin-top:8px}
+  .hero .hint{grid-column:2;grid-row:3;align-self:center;justify-self:end}
+}
 </style>
 </head>
 <body>
